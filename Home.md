@@ -1,3 +1,5 @@
+# Vinilos
+Cada una de las página contiene la información correspondiente acada una de las iteraciones.
 [Inception](Inception)<br>
 [Sprint 1](Sprint-1)<br>
 [Sprint 2](Sprint-2)<br>

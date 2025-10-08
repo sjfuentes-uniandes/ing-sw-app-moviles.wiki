@@ -1,7 +1,7 @@
 ## Backlog
 Se presenta el listado de las historias de usuario del proyecto, cada historia tiene una página única donde se detalla las actividades relacionadas a cada historia junto con sus mockups
-Código | Nombre | Resumen | Responsable | Sprint | Punto de HU |
--- | -- | -- | -- | -- |
+Código | Nombre | Resumen | Responsable | Sprint | Puntos de HU |
+-- | -- | -- | -- | -- | -- |
 [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | Santiago Fuentes | 1 | 2 |
 [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. | Santiago Lasso | 2 | 3 |
 [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesa. | Carlos Portillo | 1 | 2 |

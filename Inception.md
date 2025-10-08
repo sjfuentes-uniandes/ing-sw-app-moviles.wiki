@@ -1,4 +1,5 @@
 ## Backlog
+Se presenta el listado de las historias de usuario del proyecto, cada historia tiene una página única donde se detalla las actividades relacionadas a cada historia junto con sus mockups
 Código | Nombre | Resumen | Responsable
 -- | -- | -- | --
 [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | Santiago Fuentes |

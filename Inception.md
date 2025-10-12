@@ -66,4 +66,8 @@ En la iteración 3 se comprometen las siguientes historias de usario:<br>
 
 [Diseño en figma](https://www.figma.com/design/KlHxjIxEWD6c25MHMOCpIV/Wireframe-HU7-%7C-HU8?node-id=1-2192&t=J5GYEpaI6ZZLBlW0-1)
 
+## Evidencia de Reunión
+
+[Lunes 6 de Octubre](Evidencia-de-Reunión-Semana-1)
+
 ## Restrospectiva

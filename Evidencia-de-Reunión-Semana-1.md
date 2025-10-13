@@ -19,6 +19,7 @@ Alinear expectativas de trabajo, comunicación y dedicación para el avance del 
 - Se establece reunión de seguimiento semanal los lunes a las 20:30.
 - Slack será el canal oficial para coordinación diaria y avisos.
 - Cada integrante se compromete a dedicar **mínimo 3 horas diarias** al proyecto.
+- [Contrato de equipo](https://uniandes-my.sharepoint.com/:w:/g/personal/sj_fuentes_uniandes_edu_co/EXXYUWb1yPNNuVysGqvmLKkBLHyvz3JeAbjqMmqMtIJlcQ?e=2Rod2e)
 
 ## Próximos Pasos / Tareas
 - [ ] Definir tablero de tareas (Issues/Projects en GitHub) y plantilla de issues.

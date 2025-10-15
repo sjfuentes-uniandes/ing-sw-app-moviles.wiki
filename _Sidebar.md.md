@@ -1,16 +1,12 @@
 # Navegación
-
-- **Inicio**
-  - [[Home]]
 - **Inception**
-  - [Backlog](##Backlog)
-  - [Planeación](##Planeación)
-  - [Roadmap](#roadmap)
-  - [[Inception]]
-  - [[Evidencia-de-Reunión-Semana-1]]
-  - [[Evidencia-de-Reunión-Semana-2]]
-- **Sprint 1**
-  - [[Guías/Flujo-de-ramas]]
-  - [[Guías/Definición-de-Terminado]]
-- **Sprint 2**
-  - [[Acuerdos/Contrato-de-Equipo]]
+  - [Backlog](Inception#backlog)
+  - [Planeación](Inception#planeación)
+    - [Historia base](Inception#historia-base)
+    - [Cálculo de la velocidad](Inception#cálculo-de-la-velocidad)
+    - [Iteración 1](Inception#iteración-1)
+    - [Iteración 2](Inception#iteración-2)
+    - [Iteración 3](Inception#iteración-3)
+  - [Diseño UX/UI](Inception#diseño-uxui)
+  - [Evidencia de Reunión](Inception#evidencia-de-reunión)
+  - [Retrospectiva](Inception#restrospectiva)

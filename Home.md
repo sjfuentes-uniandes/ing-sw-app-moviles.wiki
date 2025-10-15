@@ -13,8 +13,18 @@
 | Comunicación | Mantener comunicación constante por Slack |
 | Dedicación | Poner al menos 3 horas de trabajo diario en el proyecto |
 ## Secciones
-Cada una de las página contiene la información correspondiente acada una de las iteraciones.<br>
-[Inception](Inception)<br>
-[Sprint 1](Sprint-1)<br>
-[Sprint 2](Sprint-2)<br>
-[Sprint 3](Sprint-3)<br>
+Cada una de las página contiene la información correspondiente a cada una de las iteraciones.<br>
+- **[Inception](Inception)**
+  - [Backlog](Inception#backlog)
+  - [Planeación](Inception#planeación)
+    - [Historia base](Inception#historia-base)
+    - [Cálculo de la velocidad](Inception#cálculo-de-la-velocidad)
+    - [Iteración 1](Inception#iteración-1)
+    - [Iteración 2](Inception#iteración-2)
+    - [Iteración 3](Inception#iteración-3)
+  - [Diseño UX/UI](Inception#diseño-uxui)
+  - [Evidencia de Reunión](Inception#evidencia-de-reunión)
+  - [Retrospectiva](Inception#restrospectiva)
+- **[Sprint 1](Sprint-1)**
+- **[Sprint 2](Sprint-2)**
+- **[Sprint 3](Sprint-3)**

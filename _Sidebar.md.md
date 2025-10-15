@@ -10,6 +10,6 @@
   - [Diseño UX/UI](Inception#diseño-uxui)
   - [Evidencia de Reunión](Inception#evidencia-de-reunión)
   - [Retrospectiva](Inception#restrospectiva)
-- **Sprint-1**
-- **Sprint-2**
-- **Sprint-3**
+- **[Sprint 1](Sprint-1)**
+- **[Sprint 2](Sprint-1)**
+- **[Sprint 3](Sprint-1)**

@@ -69,6 +69,6 @@ En la iteración 3 se comprometen las siguientes historias de usario:<br>
 ## Evidencia de Reunión
 
 [Lunes 6 de Octubre](Evidencia-de-Reunión-Semana-1)<br><br>
-[Lunes 13 de Octubre](Evidencia-de-Reunón-Semana-2)
+[Lunes 13 de Octubre](Evidencia-de-Reunión-Semana-2)
 
 ## Restrospectiva

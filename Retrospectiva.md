@@ -21,7 +21,7 @@
 ### 👍 Fue bien
 - Entrega del avance en la primera semana del sprint
 - Trabajo rápido y eficaz para preparar el avance de la entrega
-- [punto breve]
+- Buen sentido de colaboración por parte de los integrantes
 - [punto breve]
 
 ### 👎 Por mejorar

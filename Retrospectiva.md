@@ -11,7 +11,6 @@
 1. **Qué fue bien / Qué no (15 min)** – Hallazgos clave  
 2. **Profundizar (25 min)** – Temas priorizados por votos  
 3. **Acciones (Start/Stop/Continue) (15 min)** – Compromisos SMART  
-4. **Cierre & Kudos (5 min)** – Reconocer y asegurar próximos pasos
 
 > Tip: usa reacciones 👍👎❤️⚠️ para votaciones rápidas; 1 persona = 3 votos.
 
@@ -59,10 +58,4 @@
 | Stop | “Interrumpir PRs sin issue vinculado” | [Nombre] | [dd/mm] | 0 PRs sin issue |
 | Continue | “Pairing en bugs críticos” | [Nombre] | [dd/mm] | Tiempo de resolución < Xh |
 
-
-## 10) Kudos (5 min)
-
-- 🙌 **Agradecimientos:**  
-  - [@Nombre] por ______  
-  - [@Nombre] por ______
 

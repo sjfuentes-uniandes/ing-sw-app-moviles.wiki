@@ -12,7 +12,6 @@
 2. **Profundizar (25 min)** – Temas priorizados por votos  
 3. **Acciones (Start/Stop/Continue) (15 min)** – Compromisos SMART  
 
-> Tip: usa reacciones 👍👎❤️⚠️ para votaciones rápidas; 1 persona = 3 votos.
 
 ---
 
@@ -22,16 +21,11 @@
 - Entrega del avance en la primera semana del sprint
 - Trabajo rápido y eficaz para preparar el avance de la entrega
 - Buen sentido de colaboración por parte de los integrantes
-- [punto breve]
+- Comunicación y organización del equipo
 
 ### 👎 Por mejorar
 - Seguimiento de las actividades en el tablero
 - Distribución de la carga de trabajo
-- [punto breve]
-- [punto breve]
-
-### 💡 Sorpresas / insights
-- [punto breve]
 
 ---
 
@@ -44,7 +38,8 @@
 
 | Tema | Votos | Decisiones / Notas | Dueño |
 |---|---:|---|---|
-| [tema] | X | [acuerdo/insight] | [nombre] |
+| Seguimiento de las actividades | 4 | Actualizar el tablero de actividades a diario y/o al finalizar una actividad del proyecto | Todos |
+| Distribución del trabajo | 4 | Equilibrar mejor el trabajo a realizar durante el sprint entre todos los integrantes del equipo y pedir ayuda en caso de que la carga sea demasiado grande | Todos |
 
 ---
 
@@ -52,10 +47,10 @@
 
 
 ### ✅ Acciones priorizadas (próximo sprint)
-| Tipo | Acción (SMART) | Dueño | Fecha objetivo | Criterio de éxito |
-|---|---|---|---|---|
-| Start | “Agendar refinamiento 2×/sem (mar-jue 20:00) por 2 semanas” | [Nombre] | [dd/mm] | 90% historias con AC claros |
-| Stop | “Interrumpir PRs sin issue vinculado” | [Nombre] | [dd/mm] | 0 PRs sin issue |
-| Continue | “Pairing en bugs críticos” | [Nombre] | [dd/mm] | Tiempo de resolución < Xh |
+| Tipo | Acción (SMART) | Dueño | Criterio de éxito |
+|---|---|---|---|
+| Start | Agregar y/o Actualizar las tareas en el tablero según corresponda | Todos | Tener todas las actividades que se trabajaron durante el sprint en el tablero en la columna de done para el final del siguiente sprint. |
+| Stop | Distribución desigual de la carga de trabajo | Santiago Fuentes | Balancear mejor la carga de trabajo durante el sprint entre todos los integrantes del equipo |
+| Continue | Comunicación del equipo | Todos | Estar pendiente y responder oportunamente a los canales de comunicación establecidos |
 
 

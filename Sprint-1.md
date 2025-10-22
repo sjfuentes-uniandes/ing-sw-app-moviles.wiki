@@ -8,6 +8,6 @@
 ### Reporte de defectos
 
 ## Evidencia de Reunión
-[Lunes 20 de Octubre](Bitácora-de-Reunión)
+[Lunes 20 de Octubre](Evidencia-de-Reunión-Semana-3)
 
 ## Restrospectiva

@@ -8,5 +8,6 @@
 ### Reporte de defectos
 
 ## Evidencia de Reunión
+[Lunes 20 de Octubre](Bitácora-de-Reunión)
 
 ## Restrospectiva

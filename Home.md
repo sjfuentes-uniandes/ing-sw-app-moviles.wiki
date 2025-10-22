@@ -26,5 +26,12 @@ Cada una de las página contiene la información correspondiente a cada una de l
   - [Evidencia de Reunión](Inception#evidencia-de-reunión)
   - [Retrospectiva](Inception#restrospectiva)
 - **[Sprint 1](Sprint-1)**
+  - [Diseño arquitectonico](Sprint-1#Diseño-arquitectonico)
+  - [Estrategia de pruebas](Sprint-1#Estrategia-de-pruebas)
+  - [Artegactos de prueba](Sprint-1#Artegactos-de-prueba)
+    - [Inventario](Sprint-1#Inventario)
+    - [Script / Casos de prueba en Espresso](Sprint-1#Script-/-Casos-de-prueba-en-Espresso)
+    - [Reporte de defectos](Sprint-1#Reporte-de-defectos)
+  - [Restrospectiva](Sprint-1#)
 - **[Sprint 2](Sprint-2)**
 - **[Sprint 3](Sprint-3)**

@@ -7,6 +7,6 @@
 ### Script / Casos de prueba en Espresso
 ### Reporte de defectos
 
-##Evidencia de Reunión
+## Evidencia de Reunión
 
 ## Restrospectiva

@@ -33,6 +33,6 @@ Cada una de las página contiene la información correspondiente a cada una de l
     - [Script / Casos de prueba en Espresso](Sprint-1#Script-/-Casos-de-prueba-en-Espresso)
     - [Reporte de defectos](Sprint-1#Reporte-de-defectos)
   - [Evidencia de reunión](Sprint-1#Evidencia-de-Reunión)
-  - [Restrospectiva](Sprint-1#Restrospectiva)
+  - [Retrospectiva](Sprint-1#Retrospectiva)
 - **[Sprint 2](Sprint-2)**
 - **[Sprint 3](Sprint-3)**

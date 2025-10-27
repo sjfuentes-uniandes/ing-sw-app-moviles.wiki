@@ -12,20 +12,19 @@
 2. **Profundizar (25 min)** – Temas priorizados por votos  
 3. **Acciones (Start/Stop/Continue) (15 min)** – Compromisos SMART  
 
-
 ---
 
 ## 1) Qué fue bien / Qué no (15 min)
 
-### 👍 Fue bien
-- Entrega del avance en la primera semana del sprint
-- Trabajo rápido y eficaz para preparar el avance de la entrega
-- Buen sentido de colaboración por parte de los integrantes
-- Comunicación y organización del equipo
+### 👍 Qué fue bien
+- Entrega del avance en la primera semana del sprint.  
+- Trabajo rápido y eficaz para preparar el avance de la entrega.  
+- Buen sentido de colaboración por parte de los integrantes.  
+- Comunicación y organización del equipo.
 
 ### 👎 Por mejorar
-- Seguimiento de las actividades en el tablero
-- Distribución de la carga de trabajo
+- Seguimiento de las actividades en el tablero.  
+- Distribución de la carga de trabajo entre los integrantes.
 
 ---
 
@@ -38,19 +37,19 @@
 
 | Tema | Votos | Decisiones / Notas | Dueño |
 |---|---:|---|---|
-| Seguimiento de las actividades | 4 | Actualizar el tablero de actividades a diario y/o al finalizar una actividad del proyecto | Todos |
-| Distribución del trabajo | 4 | Equilibrar mejor el trabajo a realizar durante el sprint entre todos los integrantes del equipo y pedir ayuda en caso de que la carga sea demasiado grande | Todos |
+| Seguimiento de las actividades | 4 | Actualizar el tablero de actividades a diario y/o al finalizar una actividad del proyecto. | Todos |
+| Distribución del trabajo | 4 | Equilibrar mejor el trabajo durante el sprint y pedir ayuda si la carga es demasiado grande. | Todos |
 
 ---
 
 ## 3) Acciones – Start / Stop / Continue (15 min)
 
-
 ### ✅ Acciones priorizadas (próximo sprint)
+
 | Tipo | Acción (SMART) | Dueño | Criterio de éxito |
 |---|---|---|---|
-| Start | Agregar y/o Actualizar las tareas en el tablero según corresponda | Todos | Tener todas las actividades que se trabajaron durante el sprint en el tablero en la columna de done para el final del siguiente sprint. |
-| Stop | Distribución desigual de la carga de trabajo | Santiago Fuentes | Balancear mejor la carga de trabajo durante el sprint entre todos los integrantes del equipo |
-| Continue | Comunicación del equipo | Todos | Estar pendiente y responder oportunamente a los canales de comunicación establecidos |
+| Start | Agregar y/o actualizar las tareas en el tablero según corresponda. | Todos | Tener todas las actividades del sprint registradas en el tablero, y que la columna “Done” refleje las tareas finalizadas al cierre del sprint. |
+| Stop | Distribución desigual de la carga de trabajo. | Santiago Fuentes | Balancear la carga de trabajo durante el sprint entre todos los integrantes del equipo. |
+| Continue | Comunicación del equipo. | Todos | Estar pendientes y responder oportunamente a los canales de comunicación establecidos. |
 
 

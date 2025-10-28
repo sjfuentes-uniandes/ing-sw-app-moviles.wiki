@@ -2,9 +2,6 @@
 
 [Diseño-arquitectonico](Diseño-arquitectonico)
 
-
-
-
 ## Estrategia de pruebas
 
 ### Aplicación bajo pruebas
@@ -18,9 +15,7 @@
 - Listado de artistas disponibles en la aplicación
 
 ### Diagrama de arquitectura
-
-
-
+[Diagramas de arquitectura](Diseño-arquitectonico#Diagramas-de-arquitectura)
 
 ### Modelo de GUI
 [Wireframe de la aplicación](https://www.figma.com/proto/KlHxjIxEWD6c25MHMOCpIV/Wireframe?node-id=0-1&t=2LJ23VazaMauVisj-1)

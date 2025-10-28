@@ -1,3 +1,15 @@
+## Diagramas de arquitectura
+### Diagrama de clases
+<img width="852" height="459" alt="image" src="https://github.com/user-attachments/assets/4da61af0-eaf0-4804-9d41-b4c54245e2cf" />
+
+### Diagrama de componentes
+<img width="771" height="386" alt="image" src="https://github.com/user-attachments/assets/36e3a243-f07f-4efd-9188-17f491627783" />
+
+### Diagrama de paquetes
+<img width="926" height="536" alt="image" src="https://github.com/user-attachments/assets/e411c8f9-f62a-46ec-a84e-7ce328d46a95" />
+
+## Capas
+
 ## Model Layer (Modelo)
 **Responsabilidad**: Gestión de datos, persistencia y lógica de negocio
 

@@ -1,56 +1,95 @@
 ## Diseño arquitectonico
 
 ### Model Layer (Modelo)
-**Responsabilidad**: Gestión de datos y lógica de negocio
+**Responsabilidad**: Gestión de datos, persistencia y lógica de negocio
 
 **Componentes**:
-- `Album.kt` - Data class que representa un álbum
+- `Album.kt` - Entity class con anotaciones Room para álbum
+- `Collector.kt` - Entity class con anotaciones Room para coleccionista
 - `NetworkServiceAdapter.kt` - Servicio para comunicación con API REST
+- `VinilosRoomDatabase.kt` - Base de datos local Room
+- `AlbumsDao.kt` - Interface DAO para operaciones de álbumes
+- `CollectorsDao.kt` - Interface DAO para operaciones de coleccionistas
+
+### Repository Layer (Repositorio)
+**Responsabilidad**: Coordinación entre fuentes de datos locales y remotas
+
+**Componentes**:
+- `AlbumRepository.kt` - Gestiona cache local y sincronización de álbumes
+- `CollectorRepository.kt` - Gestiona cache local y sincronización de coleccionistas
+
+### ViewModel Layer (Modelo de Vista)
+**Responsabilidad**: Lógica de presentación y comunicación entre View y Repository
+
+**Componentes**:
+- `AlbumViewModel.kt` - Gestiona lista de álbumes, estados de carga y errores de red
+- `CollectorViewModel.kt` - Gestiona lista de coleccionistas, estados de carga y errores de red
+- `HomeViewModel.kt` - ViewModel básico con texto estático
+- `DashboardViewModel.kt` - ViewModel básico con texto estático
+- `NotificationsViewModel.kt` - ViewModel básico con texto estático
 
 ### View Layer (Vista)
 **Responsabilidad**: Interfaz de usuario y presentación
 
 **Componentes**:
 - `MainActivity.kt` - Actividad principal con navegación bottom navigation
-- `HomeFragment.kt` - Fragmento de página principal con botón para navegar a álbumes
-- `AlbumsFragment.kt` - Fragmento que muestra lista de álbumes en grid
+- `HomeFragment.kt` - Fragmento de página principal con botones de navegación
+- `AlbumsFragment.kt` - Fragmento que muestra lista de álbumes con pull-to-refresh
+- `CollectorsFragment.kt` - Fragmento que muestra lista de coleccionistas con pull-to-refresh
 - `DashboardFragment.kt` - Fragmento básico para artistas (placeholder)
-- `NotificationsFragment.kt` - Fragmento básico para coleccionistas (placeholder)
+- `NotificationsFragment.kt` - Fragmento básico para usuarios (placeholder)
 - `AlbumsAdapter.kt` - Adaptador RecyclerView con data binding para álbumes
+- `CollectorsAdapter.kt` - Adaptador RecyclerView con data binding para coleccionistas
 
-### ViewModel Layer (Modelo de Vista)
-**Responsabilidad**: Lógica de presentación y comunicación entre View y Model
+## Interfaces y Componentes Intermedios
 
-**Componentes**:
-- `AlbumViewModel.kt` - Gestiona lista de álbumes, estados de carga y errores de red
-- `HomeViewModel.kt` - ViewModel básico con texto estático
-- `DashboardViewModel.kt` - ViewModel básico con texto estático
-- `NotificationsViewModel.kt` - ViewModel básico con texto estático
+### UI ↔ ViewModel
+- **LiveData**: Observable data streams para cambios reactivos
+- **ViewBinding**: Binding automático de componentes UI
+- **Factory Pattern**: Creación de ViewModels con dependencias
+- **Observer Pattern**: Observación de cambios en LiveData
 
-## Comunicación entre Capas
+### ViewModel ↔ Repository
+- **Repository Pattern**: Abstracción de fuentes de datos
+- **Result<T>**: Wrapper para operaciones success/failure
+- **Coroutines**: Manejo asíncrono con suspend functions
+- **ViewModelScope**: Lifecycle-aware coroutine scope
 
-### View ↔ ViewModel
-- **LiveData**: AlbumViewModel expone albums, eventNetworkError, isNetworkErrorShown
-- **Observer Pattern**: AlbumsFragment observa cambios en LiveData
-- **Data Binding**: album_item.xml usa data binding para mostrar datos
+### Repository ↔ Data Sources
+- **DAO Interfaces**: Abstracción de operaciones de base de datos
+- **NetworkServiceAdapter**: Wrapper para llamadas HTTP
+- **Dispatchers.IO**: Threading para operaciones I/O
+- **suspendCoroutine**: Conversión de callbacks a suspend functions
 
-### ViewModel ↔ Model
-- **Direct Calls**: AlbumViewModel llama NetworkServiceAdapter.getAlbums()
-- **Callback Pattern**: NetworkServiceAdapter usa callbacks para respuestas asíncronas
+### Data Layer
+- **Room Database**: ORM para persistencia local
+- **Entity Annotations**: @Entity, @PrimaryKey, @Dao
+- **LiveData**: Streams reactivos desde base de datos
+- **Volley**: Cliente HTTP para API calls
 
-# Flujo de Datos
+## Flujo de Datos Offline-First
 
 ```
-View → ViewModel → Model → API
-View ← ViewModel ← Model ← API
+View → ViewModel → Repository → [DAO + NetworkAdapter] → API/Database
+View ← ViewModel ← Repository ← [DAO + NetworkAdapter] ← API/Database
 ```
 
 1. **View** solicita datos al **ViewModel**
-2. **ViewModel** solicita datos al **Model** (NetworkServiceAdapter)
-3. **Model** realiza petición HTTP a la API
-4. **Model** retorna datos via callback al **ViewModel**
-5. **ViewModel** actualiza LiveData
-6. **View** recibe actualización automática via Observer
+2. **ViewModel** solicita datos al **Repository**
+3. **Repository** retorna LiveData del **DAO** (datos cacheados)
+4. **View** muestra datos inmediatamente
+5. **Repository** sincroniza con **API** en background
+6. **Repository** actualiza **DAO** con datos frescos
+7. **LiveData** notifica cambios automáticamente
+8. **View** se actualiza con datos frescos
+
+## Manejo de Errores y Estados
+
+- **Sin Internet**: App funciona con datos cacheados
+- **Error de Red**: Se muestra mensaje, datos cacheados permanecen
+- **Cache Vacío**: Se muestra loading hasta recibir datos de API
+- **Pull-to-Refresh**: Fuerza sincronización con API
+- **Cache Invalidation**: deleteAll() + insertAll() para datos frescos
 
 ## Tecnologías
 
@@ -77,7 +116,14 @@ View ← ViewModel ← Model ← API
 ### Diagrama de arquitectura
 
 **Diagrama de clases**<br>
-<img width="509" height="355" alt="image" src="https://github.com/user-attachments/assets/60167970-1cf4-437e-a9aa-2f348f375e97" />
+<img width="852" height="459" alt="image" src="https://github.com/user-attachments/assets/4da61af0-eaf0-4804-9d41-b4c54245e2cf" />
+
+**Diagrama de componentes**<br>
+<img width="771" height="386" alt="image" src="https://github.com/user-attachments/assets/36e3a243-f07f-4efd-9188-17f491627783" />
+
+**Diagrama de paquetes**<br>
+<img width="926" height="536" alt="image" src="https://github.com/user-attachments/assets/e411c8f9-f62a-46ec-a84e-7ce328d46a95" />
+
 
 ### Modelo de GUI
 [Wireframe de la aplicación](https://www.figma.com/proto/KlHxjIxEWD6c25MHMOCpIV/Wireframe?node-id=0-1&t=2LJ23VazaMauVisj-1)

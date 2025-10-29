@@ -31,6 +31,7 @@ No se han encontrado defectos en la aplicación por el momento.
 
 ## Evidencia de Reunión
 [Lunes 20 de Octubre](Evidencia-de-Reunión-Semana-3)
+
 [Lunes 27 de Octubre](Evidencia-de-Reunión-Semana-4)
 
 ## Restrospectiva

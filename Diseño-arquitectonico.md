@@ -16,10 +16,12 @@
 **Componentes**:
 - `Album.kt` - Entity class con anotaciones Room para álbum
 - `Collector.kt` - Entity class con anotaciones Room para coleccionista
+- `Artist.kt` - Entity class con anotaciones Room para artistas
 - `NetworkServiceAdapter.kt` - Servicio para comunicación con API REST
 - `VinilosRoomDatabase.kt` - Base de datos local Room
 - `AlbumsDao.kt` - Interface DAO para operaciones de álbumes
 - `CollectorsDao.kt` - Interface DAO para operaciones de coleccionistas
+- `ArtistsDao.kt` - Interface DAO para operaciones de artistas.
 
 ### Repository Layer (Repositorio)
 **Responsabilidad**: Coordinación entre fuentes de datos locales y remotas
@@ -27,6 +29,7 @@
 **Componentes**:
 - `AlbumRepository.kt` - Gestiona cache local y sincronización de álbumes
 - `CollectorRepository.kt` - Gestiona cache local y sincronización de coleccionistas
+- `ArtistsRepository.kt` - Gestiona cache local y sincronización de artistas
 
 ## ViewModel Layer (Modelo de Vista)
 **Responsabilidad**: Lógica de presentación y comunicación entre View y Repository
@@ -34,6 +37,7 @@
 **Componentes**:
 - `AlbumViewModel.kt` - Gestiona lista de álbumes, estados de carga y errores de red
 - `CollectorViewModel.kt` - Gestiona lista de coleccionistas, estados de carga y errores de red
+- `ArtistsViewModel.kt` - Gestiona lista de artistas, estados de carga y errores de red
 - `HomeViewModel.kt` - ViewModel básico con texto estático
 - `DashboardViewModel.kt` - ViewModel básico con texto estático
 - `NotificationsViewModel.kt` - ViewModel básico con texto estático
@@ -46,10 +50,12 @@
 - `HomeFragment.kt` - Fragmento de página principal con botones de navegación
 - `AlbumsFragment.kt` - Fragmento que muestra lista de álbumes con pull-to-refresh
 - `CollectorsFragment.kt` - Fragmento que muestra lista de coleccionistas con pull-to-refresh
+- `ArtistsFragment.kt` - Fragmento que muestra la lista de artistas con pull-to-refresh
 - `DashboardFragment.kt` - Fragmento básico para artistas (placeholder)
 - `NotificationsFragment.kt` - Fragmento básico para usuarios (placeholder)
 - `AlbumsAdapter.kt` - Adaptador RecyclerView con data binding para álbumes
 - `CollectorsAdapter.kt` - Adaptador RecyclerView con data binding para coleccionistas
+- `ArtistsAdapter.kt` - Adaptador RecyclerView con data binding para artistas
 
 ## Interfaces y Componentes Intermedios
 

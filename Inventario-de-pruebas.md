@@ -9,6 +9,10 @@
   - `collector_creation_isCorrect()` - Verifica creación correcta de data class Collector
   - `collector_equality_works()` - Verifica igualdad entre objetos Collector
 
+- **ArtistTest.kt**
+  - `artist_creation_isCorrect()` - Verifica creación correcta de data class Artist
+  - `artist_equality_works()` - Verifica igualdad entre objetos Artist
+
 ### ViewModels
 - **AlbumViewModelTest.kt**
   - `albums LiveData is initialized()` - Verifica inicialización de LiveData
@@ -21,6 +25,12 @@
   - `network error LiveData is initialized as false()` - Verifica estado inicial de error
   - `refreshCollectors calls repository()` - Verifica llamada al repositorio
   - `onNetworkErrorShown sets error shown to true()` - Verifica manejo de errores
+
+- **ArtistsViewModelTest.kt**
+  - `artists LiveData is initialized()` - Verifica inicialización de LiveData
+  - `network error LiveData is initialized as false()` - Verifica estado inicial de error
+  - `refreshArtists calls repository ()` - Verifica llamada al repositorio
+  - `onNetworkErrorShown sets error shown to true ()` - Verifica manejo de errores
 
 - **HomeViewModelTest.kt**
   - `text LiveData has initial value()` - Verifica valor inicial de LiveData
@@ -45,6 +55,11 @@
   - `refreshCollectors success clears cache and inserts new data()` - Verifica limpieza de cache e inserción de datos
   - `refreshCollectors failure returns error result()` - Verifica manejo de errores de red
 
+- **ArtistsRepositoryTest.kt**
+  - `getArtists returns LiveData from DAO()` - Verifica retorno de LiveData desde DAO
+  - `refreshArtists success clears cache and inserts new data()` - Verifica limpieza de cache e inserción de datos
+  - `refreshArtists failure returns error result()` - Verifica manejo de errores de red
+
 ### Network
 - **NetworkServiceAdapterTest.kt**
   - `base URL is correct()` - Verifica URL base del servicio
@@ -60,6 +75,11 @@
   - `adapter starts with empty list()` - Verifica estado inicial del adaptador
   - `getItemCount returns correct count()` - Verifica conteo de elementos
   - `collectors property getter works correctly()` - Verifica getter de propiedad collectors
+
+- **ArtistsAdapterTest.kt**
+  - `adapter starts with empty list()` - Verifica estado inicial del adaptador
+  - `getItemCount returns correct count()`- Verifica conteo de elementos
+  - `artists property getter works correctly()` - Verifica getter de propiedad artists
 
 ### Main Activity
 - **MainActivityTest.kt**
@@ -93,19 +113,32 @@
 - **GetCollectorsListWithButton.kt**
   - `getCollectorsListWithButton()` - Verifica carga de coleccionistas via botón
 
-**Total Pruebas Espresso: 8**
+### HU03 - Consultar Artistas
+- **GetArtistsListWithButton.kt**
+  - `artist_button()` - Verifica carga de coleccionistas via botón
+
+- **GetArtistsListWithNavigationBar.kt**
+  - `getArtistsListWithNavigationBar()` - Verifica carga de Artistas via navigation bar
+
+- **NavigationWithBarToArtist.kt**
+  - `navigationWithBar()` - Verifica navegación usando bottom navigation bar
+
+- **NavigationWithButtonToArtist.kt**
+  - `navigationWithButton()` - Verifica navegación usando botón en HomeFragment
+
+**Total Pruebas Espresso: 12**
 
 ## Resumen
-- **Pruebas Unitarias**: 25 pruebas
-- **Pruebas de Instrumentación**: 8 pruebas
-- **Total**: 33 pruebas
+- **Pruebas Unitarias**: 45 pruebas
+- **Pruebas de Instrumentación**: 12 pruebas
+- **Total**: 57 pruebas
 
 ### Cobertura por Categoría
-- **Models**: 4 pruebas (Album + Collector)
-- **ViewModels**: 11 pruebas (Album, Collector, Home, Dashboard, Notifications)
-- **Repository**: 6 pruebas (Album + Collector repositories)
+- **Models**: 6 pruebas (Album + Collector + Artist)
+- **ViewModels**: 18 pruebas (Album, Collector, Artist, Home, Dashboard, Notifications)
+- **Repository**: 9 pruebas (Album + Collector + Artist repositories)
 - **Network**: 2 pruebas
-- **UI Adapters**: 6 pruebas (Albums + Collectors adapters)
+- **UI Adapters**: 9 pruebas (Albums + Collectors + Artists adapters)
 - **Main Activity**: 1 prueba
-- **Navegación UI**: 4 pruebas (Albums + Collectors navigation)
-- **Lista de datos UI**: 4 pruebas (Albums + Collectors data loading)
+- **Navegación UI**: 6 pruebas (Albums + Collectors + Artists navigation)
+- **Lista de datos UI**: 6 pruebas (Albums + Collectors + Artists data loading)

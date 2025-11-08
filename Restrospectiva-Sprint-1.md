@@ -35,7 +35,7 @@
 ## 2) Profundizar (25 min)
 
 1. **Propuesta de temas (5 min):** cada persona sugiere 1–2 tarjetas/ítems.  
-2. **Votación (2 min):** **3 votos por persona (somos 4 ⇒ 12 votos en total).**  
+2. **Votación (2 min):** **3 votos por persona.**  
 3. **Discusión (15–18 min):** 6–8 min por tema (⏱️ extender solo si hay “dos pulgares arriba”).  
 4. **Notas rápidas:** decisiones, riesgos, dueños.
 

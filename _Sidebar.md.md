@@ -20,4 +20,12 @@
   - [Evidencia de reunión](Sprint-1#Evidencia-de-Reunión)
   - [Restrospectiva](Sprint-1#Retrospectiva)
 - **[Sprint 2](Sprint-2)**
+  - [Diseño arquitectonico](Sprint-2#Diseño-arquitectonico)
+  - [Estrategia de pruebas](Sprint-2#Estrategia-de-pruebas)
+  - [Artegactos de prueba](Sprint-2#Artegactos-de-prueba)
+    - [Inventario](Sprint-2#Inventario)
+    - [Script / Casos de prueba en Espresso](Sprint-2#Script-/-Casos-de-prueba-en-Espresso)
+    - [Reporte de defectos](Sprint-2#Reporte-de-defectos)
+  - [Evidencia de reunión](Sprint-2#Evidencia-de-Reunión)
+  - [Retrospectiva](Sprint-2#Retrospectiva)
 - **[Sprint 3](Sprint-3)**

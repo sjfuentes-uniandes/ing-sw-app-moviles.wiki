@@ -32,7 +32,7 @@ No se han encontrado defectos en la aplicación por el momento.
 ## Mirco-optimizaciones
 [Micro-optimizaciones](Micro--optimizaciones)
 
-## Perfilamiento de la app
+## Perfilamiento de la app
 [Perfilamiento](Perfilamiento-de-la-app)
 
 ## Evidencia de Reunión

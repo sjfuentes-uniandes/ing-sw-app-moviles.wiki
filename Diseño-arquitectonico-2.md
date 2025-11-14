@@ -1,4 +1,7 @@
 ## Diagramas de arquitectura
+
+Para el Sprint 2, se presentan los mismos diagramas de clases y componentes que en el Sprint anterior, esto debido a que las clases no han cambiado ni se han incrementado, por lo tanto no se considera necesario una adaptación más profunda en los diagramas. Sin embargo, en el detalle de cada una de las capas, se incrementa el detalle de lo realizado durante este sprint. 
+
 ### Diagrama de clases
 <img width="852" height="459" alt="image" src="https://github.com/user-attachments/assets/4da61af0-eaf0-4804-9d41-b4c54245e2cf" />
 

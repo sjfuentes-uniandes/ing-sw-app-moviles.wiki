@@ -22,10 +22,12 @@
 - **[Sprint 2](Sprint-2)**
   - [Diseño arquitectonico](Sprint-2#Diseño-arquitectonico)
   - [Estrategia de pruebas](Sprint-2#Estrategia-de-pruebas)
-  - [Artegactos de prueba](Sprint-2#Artegactos-de-prueba)
+  - [Artefactos de prueba](Sprint-2#Artegactos-de-prueba)
     - [Inventario](Sprint-2#Inventario)
     - [Script / Casos de prueba en Espresso](Sprint-2#Script-/-Casos-de-prueba-en-Espresso)
     - [Reporte de defectos](Sprint-2#Reporte-de-defectos)
+  - [Micro-optimizaciones](Sprint-2#Micro--optimizaciones)
+  - [Perfilamiento de la app](Perfilamiento-de-la-app)
   - [Evidencia de reunión](Sprint-2#Evidencia-de-Reunión)
   - [Retrospectiva](Sprint-2#Retrospectiva)
 - **[Sprint 3](Sprint-3)**

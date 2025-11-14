@@ -35,4 +35,7 @@ No se han encontrado defectos en la aplicación por el momento.
 [Lunes 10 de Noviembre](Evidencia-de-Reunión-Semana-6)
 
 ## Restrospectiva
+
+[Estimación Sprint 1 y Burdown Chart](Restrospectiva-Sprint-1#Reflexión-de-Estimación)
+
 [Retrospectiva](Retrospectiva-Sprint-2)

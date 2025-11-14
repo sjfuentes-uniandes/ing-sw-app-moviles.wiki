@@ -32,6 +32,10 @@ No se han encontrado defectos en la aplicación por el momento.
 ## Micro-optimizaciones
 [Micro-optimizaciones](Micro--optimizaciones)
 
+### Uso de practicas para evitar ANR y mejorar consumo de memoria.
+
+El uso de prácticas como la implementación de DAOs y varios hilos de ejecucución se implementó a todas las Historias de Usuario desde el comienzo del desarrollo en el Sprint 1, de tal forma que se puede bajar información del backend en el background y las se quedan almacenas en caché para brindar una mejor experiencia al usuario.
+
 ## Perfilamiento de la app
 [Perfilamiento](Perfilamiento-de-la-app)
 

@@ -36,6 +36,7 @@ No se han encontrado defectos en la aplicación por el momento.
 
 ## Restrospectiva
 
-[Estimación Sprint 1 y Burdown Chart](Restrospectiva-Sprint-1#Reflexión-de-Estimación)
+### Reflexión sobre la estimación en el Sprint 1
+
 
 [Retrospectiva](Retrospectiva-Sprint-2)

@@ -29,6 +29,9 @@
 ### Reporte de defectos
 No se han encontrado defectos en la aplicación por el momento.
 
+## Mirco-optimizaciones
+[Micro-optimizaciones](Micro--optimizaciones)
+
 ## Evidencia de Reunión
 [Lunes 3 de Noviembre](Evidencia-de-Reunión-Semana-5)
 

@@ -357,57 +357,6 @@ El layout usa:
 
 ---
 
-## 4. 📝 Cambios Sugeridos (Pendientes - Alcance Global)
-
-### 4.1 Dependencias Obsoletas
-
-**Archivo:** `gradle/libs.versions.toml` y `app/build.gradle.kts`
-
-| Dependencia | Versión Actual | Versión Sugerida | Impacto HU004 |
-|-------------|----------------|------------------|---------------|
-| Navigation | 2.6.0 | 2.9.6 | Bajo |
-| Room | 2.5.0 | 2.8.3 | Ninguno |
-| Test Runner | 1.6.2 | 1.7.0 | Ninguno |
-| Coroutines Test | 1.7.3 | 1.8.1 | Ninguno |
-
-**Acción:** Actualizar en un PR separado con validación CI completa.
-
----
-
-### 4.2 FragmentContainerView
-
-**Archivo:** `app/src/main/res/layout/activity_main.xml`
-
-**Antes:**
-```xml
-<fragment
-    android:id="@+id/nav_host_fragment_activity_main"
-    android:name="androidx.navigation.fragment.NavHostFragment"
-    ... />
-```
-
-**Sugerido:**
-```xml
-<androidx.fragment.app.FragmentContainerView
-    android:id="@+id/nav_host_fragment_activity_main"
-    android:name="androidx.navigation.fragment.NavHostFragment"
-    ... />
-```
-
-**Beneficio:** Mejor timing de lifecycle events y soporte para FragmentTransaction.
-
----
-
-### 4.3 DiffUtil en Otros Adapters
-
-**Archivos pendientes:**
-- `app/src/main/java/com/example/vinilos/ui/adapters/AlbumsAdapter.kt`
-- `app/src/main/java/com/example/vinilos/ui/adapters/CollectorsAdapter.kt`
-
-**Acción:** Aplicar el mismo patrón de DiffUtil usado en ArtistsAdapter.
-
----
-
 ## 5. 🧪 Validación de Cambios
 
 ### 5.1 Compilación
@@ -455,26 +404,9 @@ El layout usa:
 
 ---
 
-## 6. 📊 Resumen de Impacto
 
-### Beneficios Cuantificables
 
-| Aspecto | Mejora |
-|---------|--------|
-| Performance RecyclerView | 75-85% más rápido en actualizaciones |
-| CPU usage | 80% reducción en re-bind de items |
-| Animaciones | Agregadas automáticamente |
-| Frame drops | Eliminados en scroll |
-| Overhead de layout | 75% reducción con setHasFixedSize |
 
-### Beneficios Cualitativos
-
-- ✅ Mejor experiencia de usuario (animaciones fluidas)
-- ✅ Código más mantenible (patrón estándar de DiffUtil)
-- ✅ Escalabilidad mejorada (listas grandes sin degradación)
-- ✅ Consistencia con best practices de Android
-
----
 
 
 

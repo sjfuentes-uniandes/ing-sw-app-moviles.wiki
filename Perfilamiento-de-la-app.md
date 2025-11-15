@@ -96,6 +96,7 @@ Las capturas muestran siempre:
 
 ### CPU y memoria – antes vs después
 
+<img width="923" height="191" alt="image" src="https://github.com/user-attachments/assets/1cb4fbb9-ff3c-4915-9cfe-342c9443a17d" />
 <img width="918" height="182" alt="image" src="https://github.com/user-attachments/assets/bdb3e55d-c966-4e98-9742-30ffb7c85173" />
 
 

@@ -348,14 +348,6 @@ Estos tests están vinculados a:
 
 ---
 
-## 📚 Referencias
-
-- [Espresso Testing Guide](https://developer.android.com/training/testing/espresso)
-- [ViewActions Documentation](https://developer.android.com/reference/androidx/test/espresso/action/ViewActions)
-- [RecyclerView Testing](https://developer.android.com/training/testing/espresso/lists)
-- [ActivityScenarioRule](https://developer.android.com/reference/androidx/test/ext/junit/rules/ActivityScenarioRule)
-
----
 
 
 

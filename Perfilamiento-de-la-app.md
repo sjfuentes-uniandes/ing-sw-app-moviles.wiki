@@ -102,7 +102,7 @@ Las capturas muestran siempre:
 
 ### Consumo de memoria (Java/Kotlin Allocations) – antes vs después
 
-<img width="919" height="161" alt="image" src="https://github.com/user-attachments/assets/f9b7bdc3-5a1b-42d1-86e2-80030d13a2f3" />
+<img width="919" height="161" alt="image" src="https://github.com/user-attachments/assets/db361da8-09d9-4c6b-ab9d-ed0fb58da245" />
 
 
 Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)

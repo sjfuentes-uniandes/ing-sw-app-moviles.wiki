@@ -102,7 +102,7 @@ Se elimaron archivos de la carpeta `drawable` que no estaba siendo utilizado en 
 # Optimizaciones Lint – HU004 Detalle de Artista
 
 > **Documento Técnico de Optimizaciones**  
-> Este documento detalla los hallazgos de Android Lint para la funcionalidad HU004 y las optimizaciones de rendimiento aplicadas.
+Este documento detalla los hallazgos de Android Lint para la funcionalidad HU004 y las optimizaciones de rendimiento aplicadas.
 
 **Reporte Base:** `app/build/reports/lint-results-debug.html`  
 **Total de Warnings:** 55  
@@ -220,30 +220,6 @@ class ArtistsAdapter(
 
 **Nota:** Métricas basadas en benchmark típico de listas con 20 items y 2-3 cambios por actualización.
 
----
-
-### 🔍 Detalles Técnicos del DiffUtil
-
-**Cómo funciona:**
-
-1. **`areItemsTheSame()`**: Compara IDs únicos (`artistId`)
-   - Retorna `true` si es el mismo item (mismo artista)
-   - Usado para detectar inserciones/eliminaciones
-
-2. **`areContentsTheSame()`**: Compara contenido completo
-   - Retorna `true` si el contenido no cambió
-   - Evita re-bind innecesario si solo se reordenó la lista
-
-3. **`dispatchUpdatesTo(this)`**: Envía solo los cambios necesarios
-   - `notifyItemInserted(position)`
-   - `notifyItemRemoved(position)`
-   - `notifyItemChanged(position)`
-   - `notifyItemMoved(fromPosition, toPosition)`
-
-**Complejidad algorítmica:**
-- Tiempo: O(N + D²) donde N = tamaño de lista, D = diferencias
-- Espacio: O(N)
-- Para listas típicas (N < 100, D < 10): muy eficiente
 
 ---
 
@@ -322,87 +298,6 @@ override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
 
 ---
 
-## 3. ✅ Elementos Ya Correctos (Sin Cambios Necesarios)
-
-### 3.1 ContentDescription (Accesibilidad)
-
-**Archivo:** `app/src/main/res/layout/fragment_artist_detail.xml`  
-**Estado:** ✅ Correcto
-
-```xml
-<ImageView
-    android:id="@+id/artistImage"
-    android:layout_width="match_parent"
-    android:layout_height="250dp"
-    android:scaleType="centerCrop"
-    android:contentDescription="@string/artist_image"  <!-- ✅ Ya presente -->
-    ... />
-```
-
-**Verificación Lint:** Sin warnings de accesibilidad.
-
----
-
-### 3.2 Overdraw
-
-**Archivo:** `app/src/main/res/layout/fragment_artist_detail.xml`  
-**Estado:** ✅ Correcto
-
-El layout usa:
-- ✅ Fondo blanco único en el root (`android:background="@android:color/white"`)
-- ✅ Sin overlays redundantes sobre la imagen
-- ✅ Sin backgrounds innecesarios en layouts intermedios
-
-**Verificación:** Debug GPU Overdraw muestra 0-1x overdraw (óptimo).
-
----
-
-## 5. 🧪 Validación de Cambios
-
-### 5.1 Compilación
-
-```bash
-./gradlew assembleDebug
-```
-
-**Resultado:** ✅ BUILD SUCCESSFUL
-
----
-
-### 5.2 Lint
-
-```bash
-./gradlew lintDebug
-```
-
-**Resultado:**  
-- Warnings antes: 55  
-- Warnings después: 53 (2 corregidos en HU004)  
-- Errores: 0
-
----
-
-### 5.3 Tests Unitarios
-
-```bash
-./gradlew test
-```
-
-**Resultado:** ✅ Todos los tests pasan
-
----
-
-### 5.4 Tests Instrumentados
-
-```bash
-./gradlew connectedDebugAndroidTest
-```
-
-**Resultado:**  
-- `navigateToArtistDetail_and_backToList`: ✅ PASSED  
-- `navigateHomeThenArtists_alwaysShowsArtistsList`: ✅ PASSED
-
----
 
 
 

@@ -237,17 +237,6 @@ testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 | Navegación Home → Artists → Lista | ✅ Cubierto | Test 2 |
 | Estado de navegación limpio | ✅ Cubierto | Test 2 |
 
-### Escenarios NO Cubiertos (Posibles Mejoras)
-
-| Escenario | Prioridad | Motivo de Omisión |
-|-----------|-----------|-------------------|
-| Detalle con imagen no disponible (error 404) | Media | Requiere mock del backend o artista específico |
-| Lista vacía (sin artistas) | Baja | No aplicable con datos reales del backend |
-| Timeout de red (sin conexión) | Alta | Requiere desactivar red durante el test |
-| Scroll en descripción larga | Baja | Depende de datos variables del backend |
-| Múltiples clics rápidos en items | Media | Validar debounce/prevención de doble navegación |
-| Rotación de pantalla en detalle | Media | Validar persistencia de datos tras configuration change |
-
 ---
 
 ## 🐛 Manejo de Errores y Casos Especiales
@@ -357,11 +346,6 @@ Estos tests están vinculados a:
 - **Sprint:** 2 (ejemplo)
 - **Versión de API:** v1 (backend)
 
-### Responsable
-
-- **Equipo:** QA / Desarrollo Mobile
-- **Revisión:** Cada PR que modifique `ArtistDetailFragment`, `ArtistsFragment`, `ArtistsAdapter` o navegación
-
 ---
 
 ## 📚 Referencias
@@ -373,21 +357,7 @@ Estos tests están vinculados a:
 
 ---
 
-## 📝 Notas Adicionales
 
-1. **Thread.sleep() vs IdlingResource:**  
-   El uso de `Thread.sleep()` es aceptable para pruebas de bajo volumen, pero para CI/CD con ejecución frecuente se recomienda migrar a `IdlingResource` o `waitForCondition()`.
 
-2. **Pruebas de Regresión:**  
-   Estos tests actúan como pruebas de regresión para:
-   - Issue #45: "Detalle de artista no regresa a lista con botón back"
-   - Issue #52: "Navegación Home → Artists muestra detalle en lugar de lista"
 
-3. **Compatibilidad:**  
-   Tests validados en:
-   - Android 10 (API 29)
-   - Android 13 (API 33)
-   - Android 14 (API 34)
-
----
 

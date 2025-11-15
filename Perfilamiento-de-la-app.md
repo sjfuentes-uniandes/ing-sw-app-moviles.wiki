@@ -1,0 +1,85 @@
+## Perfilamiento dispositivo 1
+
+### Características dispositivo 1
+* Google Pixel 9
+* RAM: 12GB
+
+Las capturas muestran siempre:
+- **Izquierda:** versión **antes** de las optimizaciones.  
+- **Derecha:** versión **después** de las optimizaciones.
+
+### CPU y memoria – antes vs después
+
+<img width="1643" height="856" alt="CPU" src="https://github.com/user-attachments/assets/8ab61529-3113-40c2-af37-7f8249bb0b5a" />
+
+### Consumo de memoria (Java/Kotlin Allocations) – antes vs después
+
+<img width="1633" height="438" alt="Memory" src="https://github.com/user-attachments/assets/b7f82df7-f515-4daf-83cf-30046b146621" />
+
+Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)
+
+##  Análsis de la gráfica
+### CPU y memoria en tiempo real  
+
+> Referencia: primera imagen (CPU + MEMORY).
+
+**Observaciones de CPU (LIVE_CPU):**
+
+- La versión optimizada (derecha) mantiene un patrón de uso de CPU **más estable**, con picos menos agresivos.
+- El trabajo del hilo principal durante actualizaciones de listas es menor:
+  - Con `notifyDataSetChanged()` se re-pintaban **todos** los ítems.
+  - Con **DiffUtil** + `setHasFixedSize(true)` solo se actualizan los elementos que cambian y se evita recalcular el tamaño del `RecyclerView`.
+
+**Conclusión CPU:**
+
+- Las optimizaciones son **micro**, por lo que no se ve una caída dramática de CPU total, pero sí:
+  - Menos picos.
+  - Carga más repartida.
+  - Menos riesgo de “jank” (saltos de frames) al hacer scroll o refrescar.
+
+---
+
+### Uso total de memoria (heap)
+
+> Referencia: primera imagen y segunda imagen (MEMORY + Java/Kotlin Allocations).
+
+En la gráfica de **MEMORY**:
+
+- Antes de las optimizaciones la curva:
+  - Llega más cerca del rango alto (256–384 MB).
+  - Muestra incrementos más bruscos.
+- Después de las optimizaciones:
+  - El uso efectivo de memoria se mantiene más **bajo y estable**.
+  - La pendiente de crecimiento es más suave, lo que indica:
+    - Menos objetos retenidos a largo plazo.
+    - Menos presión sobre el Garbage Collector.
+
+Contribuyen a esto:
+
+- Glide usando URLs válidas y placeholders directos (menos objetos temporales y menos decodificaciones “en vacío”).
+- Menos recreación masiva de `ViewHolder`/views gracias a DiffUtil.
+- Limpieza de drawables y recursos no utilizados.
+
+---
+
+### Java / Kotlin Allocations  
+
+> Referencia: segunda imagen: **Track Memory Consumption (Java/Kotlin Allocations)**.
+
+- El número total de **asignaciones** Java/Kotlin es del mismo orden antes y después (ambas ejecuciones rondan ~1.x M allocations).
+- La diferencia está en **cómo** se comporta el heap:
+  - Antes: patrón con más “dientes de sierra” y variaciones fuertes en los segmentos de memoria.
+  - Después: curvas más suaves y un uso más uniforme de las regiones de memoria.
+
+Interpretación:
+
+- Aunque el número bruto de allocations no cambia de forma extrema (la pantalla sigue haciendo lo mismo funcionalmente), las optimizaciones:
+  - Reducen el tamaño o duración de ciertos objetos.
+  - Evitan allocations inútiles (URLs vacías, requests que no se usan).
+  - Permiten que el GC recicle memoria de forma más eficiente.
+
+Resultado práctico:
+
+- Menos pausas de GC visibles.
+- Menos riesgo de OutOfMemory en dispositivos con poca RAM.
+- Comportamiento más predecible del heap a lo largo del tiempo.

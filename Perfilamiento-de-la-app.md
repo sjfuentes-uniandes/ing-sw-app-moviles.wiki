@@ -96,7 +96,8 @@ Las capturas muestran siempre:
 
 ### CPU y memoria – antes vs después
 
-<img width="922" height="95" alt="image" src="https://github.com/user-attachments/assets/ae0c4397-f5fe-4883-93ed-7262c1b4337b" />
+<img width="918" height="182" alt="image" src="https://github.com/user-attachments/assets/bdb3e55d-c966-4e98-9742-30ffb7c85173" />
+
 
 
 ### Consumo de memoria (Java/Kotlin Allocations) – antes vs después

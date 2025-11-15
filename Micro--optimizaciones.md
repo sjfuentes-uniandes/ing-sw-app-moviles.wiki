@@ -2,6 +2,8 @@
 
 Las siguiente micro-optimizaciones se basaron en recomendaciones del Lint de Android Studio.
 
+### Historias Sprint 1
+
 ### 1. **DiffUtil en RecyclerView Adapters**
 
 **Archivos modificados:**

@@ -99,12 +99,6 @@ try {
 
 Se elimaron archivos de la carpeta `drawable` que no estaba siendo utilizado en ninguna parte del código.
 
-# Optimización Lint – HU004 Detalle de Artista
-
-Este documento resume los hallazgos de Lint (Debug) relevantes para la funcionalidad de Detalle de Artista y las acciones aplicadas.
-
-Reporte: app/build/reports/lint-results-debug.html (55 warnings totales)
-
 # Optimizaciones Lint – HU004 Detalle de Artista
 
 > **Documento Técnico de Optimizaciones**  
@@ -482,32 +476,9 @@ El layout usa:
 
 ---
 
-## 7. 🔄 Próximos Pasos Recomendados
 
-### Prioridad Alta
-- [ ] Aplicar DiffUtil en `AlbumsAdapter` y `CollectorsAdapter`
-- [ ] Agregar `setHasFixedSize(true)` en otros RecyclerViews del proyecto
 
-### Prioridad Media
-- [ ] Actualizar dependencias obsoletas (Navigation, Room)
-- [ ] Migrar kapt a KSP para Room
-- [ ] Reemplazar `<fragment>` por `FragmentContainerView`
 
-### Prioridad Baja
-- [ ] Considerar ListAdapter como alternativa a DiffUtil manual
-- [ ] Implementar Paging3 si las listas crecen >100 items
-- [ ] Agregar métricas de performance (Firebase Performance)
-
----
-
-## 8. 📚 Referencias
-
-- [RecyclerView Performance](https://developer.android.com/topic/performance/rendering/optimizing-view-hierarchies#recycler-view)
-- [DiffUtil Documentation](https://developer.android.com/reference/androidx/recyclerview/widget/DiffUtil)
-- [Lint Checks Catalog](https://googlesamples.github.io/android-custom-lint-rules/checks/index.md.html)
-- [Android Performance Patterns](https://www.youtube.com/playlist?list=PLWz5rJ2EKKc9CBxr3BVjPTPoDPLdPIFCE)
-
----
 
 
 

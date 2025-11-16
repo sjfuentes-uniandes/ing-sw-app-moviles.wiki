@@ -171,6 +171,9 @@ Las capturas muestran siempre:
 
 <img width="797" height="253" alt="image" src="https://github.com/user-attachments/assets/d8467be9-5dde-49c5-a4bf-185ac7347914" />
 
+<img width="916" height="266" alt="image" src="https://github.com/user-attachments/assets/b78e1287-4ec6-4abb-ac83-880523f35264" />
+
+
 Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)
 
 

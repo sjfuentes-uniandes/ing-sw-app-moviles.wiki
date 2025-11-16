@@ -52,6 +52,7 @@ Para el Sprint 2, se presentan los mismos diagramas de clases y componentes que 
 - `MainActivity.kt` - Actividad principal con navegación bottom navigation
 - `HomeFragment.kt` - Fragmento de página principal con botones de navegación
 - `AlbumsFragment.kt` - Fragmento que muestra lista de álbumes con pull-to-refresh
+- `AddAlbumsFragment.kt` - Fragmento que muestra el formulario para crear un album
 - `CollectorsFragment.kt` - Fragmento que muestra lista de coleccionistas con pull-to-refresh
 - `ArtistsFragment.kt` - Fragmento que muestra la lista de artistas con pull-to-refresh
 - `DashboardFragment.kt` - Fragmento básico para artistas (placeholder)

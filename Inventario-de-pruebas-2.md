@@ -347,8 +347,142 @@ Estos tests están vinculados a:
 - **Versión de API:** v1 (backend)
 
 ---
+# Documentación de Pruebas UI - HU07 Crear álbum 
 
+## 📋 Información General
 
+**Historia de Usuario:** HU07 - Crear álbum
+
+**Tipo de Pruebas:** UI/Instrumentadas con Espresso  
+
+**Ubicación:** `app/src/androidTest/java/com/example/vinilos/HU07-crear-album/AddAlbumFragmentTest.kt`  
+
+**Framework:** Android Espresso + JUnit4  
+
+**Nivel:** Integration/E2E (End-to-End)
+
+---
+
+## 🎯 Objetivo de las Pruebas
+
+Validar el flujo completo de la creación de un álbum.
+
+1. Navegación desde el home a lista de álbumes
+2. Navegación desde lista de álbumes a formulario de creación
+3. Ingreso de datos en formulario y validaciones
+4. Selección de artista, imagen y tracks
+5. Creación de un álbum y navegación de regreso
+
+---
+
+## 🧪 Casos de Prueba Implementados
+
+### 1. `createAlbum_fillsFormAndSubmits_navigatesBack()`
+
+**Descripción Funcional:**  
+Verifica que un usuario pueda navegar desde el home hasta el formulario de creación de un álbum, completar todos los campos requeridos, seleccionar un artista, agregar una imagen, agregar tracks, y crear exitosamente un álbum que regrese al listado.
+
+**Flujo de Usuario:**
+
+1. Usuario abre la aplicación
+2. Usuario hace click en "Albums" (botón de navegación)
+3. Sistema carga y muestra la lista de álbumes
+4. Usuario hace clic en "Crear álbum"
+5. Sistema muestra el formulario de crear álbum con título "Crear Album"
+6. Usuario llena información requerida:
+   - Nombre del álbum
+   - Descripción
+   - Fecha de lanzamiento
+   - Selecciona un artista de la lista
+   - Género
+   - Sello discográfico
+   - Selecciona una imagen
+   - Agrega un track
+7. Usuario hace clic en "Crear álbum"
+8. Sistema envía información y regresa a listado de álbumes
+
+**Descripción Técnica:**
+
+```kotlin
+@Test
+fun createAlbum_fillsFormAndSubmits_navigatesBack()
+```
+
+**Pasos de Ejecución:**
+
+| # | Acción | Selector | Tipo | Objetivo |
+|---|--------|----------|------|----------|
+| 1 | Verificar botón Albums visible | `R.id.btn_albums` | Button | Validar UI inicial |
+| 2 | Click en botón Albums | `R.id.btn_albums` | Button | Navegación a módulo de álbumes |
+| 3 | Espera de carga | `Thread.sleep(2000)` | Delay fijo | Mitigar cold start del backend |
+| 4 | Verificar botón crear álbum visible | `R.id.add_album_button` | Button | Validar carga de lista |
+| 5 | Click en crear álbum | `R.id.add_album_button` | Button | Navegación a formulario |
+| 6 | Espera de carga | `Thread.sleep(2000)` | Delay fijo | Esperar renderizado del formulario |
+| 7 | Verificar título del formulario | `withText("Crear Album")` | TextView | Validar pantalla correcta |
+| 8 | Verificar campo nombre visible | `R.id.name_edit_text` | EditText | Validar UI del formulario |
+| 9 | Click y llenar nombre | `R.id.name_edit_text` | EditText | Ingresar "Nuevo Álbum de Prueba" |
+| 10 | Verificar campo descripción visible | `R.id.description_edit_text` | EditText | Validar UI del formulario |
+| 11 | Click y llenar descripción | `R.id.description_edit_text` | EditText | Ingresar descripción de prueba |
+| 12 | Verificar campo fecha visible | `R.id.release_date_edit_text` | EditText | Validar UI del formulario |
+| 13 | Llenar fecha de lanzamiento | `R.id.release_date_edit_text` | EditText | Ingresar "2024-01-01" |
+| 14 | Seleccionar artista | Acceso directo al fragment | Programático | Seleccionar primer artista disponible |
+| 15 | Verificar campo género visible | `R.id.genre_edit_text` | EditText | Validar UI del formulario |
+| 16 | Click y llenar género | `R.id.genre_edit_text` | EditText | Ingresar "Rock" |
+| 17 | Verificar campo sello visible | `R.id.record_label_edit_text` | EditText | Validar UI del formulario |
+| 18 | Click y llenar sello discográfico | `R.id.record_label_edit_text` | EditText | Ingresar "Sony Music" |
+| 19 | Mockear selección de imagen | `Intent.ACTION_GET_CONTENT` | Intent Mock | Simular selección de imagen |
+| 20 | Click en botón buscar imagen | `R.id.browse_image_button` | Button | Abrir selector de imagen |
+| 21 | Agregar track | Acceso directo al fragment | Programático | Agregar "Demo Track A" |
+| 22 | Scroll y verificar botón crear | `R.id.create_album_button` | Button | Validar botón visible |
+| 23 | Click en crear álbum | `R.id.create_album_button` | Button | Enviar formulario |
+| 24 | Espera de procesamiento | `Thread.sleep(1500)` | Delay fijo | Esperar respuesta del servidor |
+| 25 | Verificar regreso a lista | `R.id.add_album_button` | Button | Validar navegación de regreso |
+
+**Assertions (Verificaciones):**
+
+- ✅ Botón de Albums se muestra en la pantalla inicial
+- ✅ Botón de crear álbum se muestra después de navegar al módulo
+- ✅ Título "Crear Album" es visible en el formulario
+- ✅ Todos los campos del formulario son visibles y editables:
+  - Campo nombre
+  - Campo descripción
+  - Campo fecha de lanzamiento
+  - Campo género
+  - Campo sello discográfico
+- ✅ Artista se selecciona correctamente desde la lista disponible
+- ✅ Imagen se selecciona mediante mock de Intent
+- ✅ Track se agrega correctamente a la lista
+- ✅ Botón de crear álbum es visible y clickeable
+- ✅ Después de crear, se regresa al listado de álbumes (botón crear visible nuevamente)
+
+**Cobertura Funcional:**
+
+- Navegación entre pantallas (home → lista → formulario → lista)
+- Carga de datos desde API (artistas disponibles)
+- Renderizado de componentes UI del formulario
+- Validación de campos requeridos
+- Selección de artista desde lista desplegable
+- Selección de imagen mediante Intent
+- Agregado de tracks dinámicamente
+- Envío de formulario y creación de álbum
+- Navegación de regreso tras creación exitosa
+
+**Riesgos Mitigados:**
+
+- Backend en cold start (Render): esperas de 2 segundos en puntos críticos
+- Race conditions de carga asíncrona de artistas
+- Selección de imagen requiere mock de Intent (no se puede abrir selector real en tests)
+- Interacciones programáticas necesarias para campos complejos (artista, tracks)
+
+**Notas Técnicas:**
+
+- Uso de `forceClick()` personalizado para asegurar clicks en elementos que pueden no estar completamente interactuables
+- Acceso directo al fragment mediante `activityRule.scenario.onActivity` para operaciones complejas (selección de artista, agregado de tracks)
+- Mock de Intent para simular selección de imagen sin abrir el selector real del sistema
+- Uso de `Intents.init()` y `Intents.release()` para manejo de Intents mockeados
+- Cierre de teclado virtual (`closeSoftKeyboard()`) para evitar interferencias en las interacciones
+
+---
 
 
 

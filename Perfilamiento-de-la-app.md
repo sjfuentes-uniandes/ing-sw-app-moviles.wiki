@@ -103,6 +103,8 @@ Las capturas muestran siempre:
 
 ### Consumo de memoria (Java/Kotlin Allocations) – antes vs después
 
+<img width="497" height="216" alt="image" src="https://github.com/user-attachments/assets/462c5c3f-536c-4302-a062-764eb835cfe2" />
+
 <img width="919" height="161" alt="image" src="https://github.com/user-attachments/assets/db361da8-09d9-4c6b-ab9d-ed0fb58da245" />
 
 

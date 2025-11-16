@@ -202,10 +202,6 @@ Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprin
 - **Rendimiento gráfico fluido**: Frames Janky de 8.30%, dentro del objetivo (<10%). La mayoría de frames se renderiza en 10-12 ms (objetivo: <16 ms para 60 FPS).
 
 - **Sin memory leaks detectados**: Arquitectura limpia con Single Activity y MVVM.
-
-### 📊 Impacto General
-
-Las optimizaciones implementadas mejoraron significativamente el rendimiento de la aplicación, con reducciones notables en consumo de memoria Java Heap (-33%) y mejora en fluidez gráfica (-28% de frames janky). La app mantiene un rendimiento estable sin memory leaks y cumple con los objetivos de 60 FPS en la mayoría de escenarios.
 ---
 
 

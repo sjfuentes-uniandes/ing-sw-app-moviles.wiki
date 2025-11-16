@@ -84,11 +84,11 @@ Resultado práctico:
 - Menos riesgo de OutOfMemory en dispositivos con poca RAM.
 - Comportamiento más predecible del heap a lo largo del tiempo.
 
-## Perfilamiento dispositivo 3
+## Perfilamiento dispositivo 2
 
-### Características dispositivo 3
-* Vivo y38 
-* RAM: 8GB
+### Características dispositivo 2
+* Oppo Reno13F 
+* RAM: 12GB
 
 Las capturas muestran siempre:
 - **Izquierda:** versión **antes** de las optimizaciones.  
@@ -103,9 +103,9 @@ Las capturas muestran siempre:
 
 ### Consumo de memoria (Java/Kotlin Allocations) – antes vs después
 
+<img width="497" height="216" alt="image" src="https://github.com/user-attachments/assets/462c5c3f-536c-4302-a062-764eb835cfe2" />
 
-
-<img width="797" height="253" alt="image" src="https://github.com/user-attachments/assets/0c498ce7-ab7f-4f69-85a4-918856460645" />
+<img width="919" height="161" alt="image" src="https://github.com/user-attachments/assets/db361da8-09d9-4c6b-ab9d-ed0fb58da245" />
 
 
 
@@ -150,11 +150,11 @@ Las optimizaciones implementadas mejoran significativamente el rendimiento:
 
 ---
 
-## Perfilamiento dispositivo 2
+## Perfilamiento dispositivo 3
 
-### Características dispositivo 2
-* Oppo Reno 13f 
-* RAM: 12GB
+### Características dispositivo 3
+* Vivo y38 
+* RAM: 8GB
 
 Las capturas muestran siempre:
 - **Izquierda:** versión **antes** de las optimizaciones.  
@@ -169,10 +169,8 @@ Las capturas muestran siempre:
 
 ### Consumo de memoria (Java/Kotlin Allocations) – antes vs después
 
-<img width="497" height="216" alt="image" src="https://github.com/user-attachments/assets/462c5c3f-536c-4302-a062-764eb835cfe2" />
 
-<img width="919" height="161" alt="image" src="https://github.com/user-attachments/assets/db361da8-09d9-4c6b-ab9d-ed0fb58da245" />
-
+<img width="797" height="253" alt="image" src="https://github.com/user-attachments/assets/d8467be9-5dde-49c5-a4bf-185ac7347914" />
 
 Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)
 

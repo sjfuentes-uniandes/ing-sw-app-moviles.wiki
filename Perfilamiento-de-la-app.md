@@ -162,7 +162,7 @@ Las capturas muestran siempre:
 
 ### CPU y memoria – antes vs después
 
-
+<img width="916" height="266" alt="image" src="https://github.com/user-attachments/assets/b78e1287-4ec6-4abb-ac83-880523f35264" />
 <img width="919" height="299" alt="image" src="https://github.com/user-attachments/assets/184176ed-f03a-4e8e-8f8f-baca920028ec" />
 
 
@@ -171,7 +171,7 @@ Las capturas muestran siempre:
 
 <img width="797" height="253" alt="image" src="https://github.com/user-attachments/assets/d8467be9-5dde-49c5-a4bf-185ac7347914" />
 
-<img width="916" height="266" alt="image" src="https://github.com/user-attachments/assets/b78e1287-4ec6-4abb-ac83-880523f35264" />
+
 
 
 Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)

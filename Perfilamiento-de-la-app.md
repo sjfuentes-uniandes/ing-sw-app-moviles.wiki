@@ -176,42 +176,36 @@ Las capturas muestran siempre:
 Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)
 
 
-## 🎯 Optimizaciones Implementadas
-
-| Componente | Cambio | Beneficio Esperado |
-|------------|--------|-------------------|
-| **ArtistsAdapter** | `notifyDataSetChanged()` → `DiffUtil` | Menos re-binds, menos allocations |
-| **RecyclerView** | Agregado `setHasFixedSize(true)` | Sin re-mediciones innecesarias |
-| **Layout Detalle** | Botón 32→48dp, fuente auto-resize, imagen 250→200dp | Mejor UX y menos memoria |
-
----
-
-## 📊 Resultados Comparativos
+## 2) Resultados Comparativos
 
 | Métrica | CON Optimizaciones | SIN Optimizaciones | Mejora |
-|---------|-------------------|-------------------|--------|
-| **RAM Pico** | 163 MB | ~185 MB | **-12% (22 MB)** ✅ |
-| **Allocations (scroll)** | ~850 objetos | ~2,100 objetos | **-60%** ✅ |
-| **Frames Jank (>16ms)** | 6.41% | ~11.8% | **-46%** ✅ |
-| **CPU Promedio (scroll)** | ~22% | ~35% | **-37%** ✅ |
-| **Tiempo navegación** | ~180ms | ~240ms | **-25%** ✅ |
-| **Eventos GC (32s)** | 0-1 | 2-3 | **-50%** ✅ |
-
-
+|---|---:|---:|---:|
+| RAM Pico (PSS) | 103.37 MB | 106.67 MB | -3.09% (3.3 MB) ✅ |
+| Java Heap | 11.94 MB | 17.86 MB | -33.15% (5.92 MB) ✅ |
+| Code Size | 30.11 MB | 31.29 MB | -3.77% (1.18 MB) ✅ |
+| Frames Jank (>16ms) | 8.30% | ~11-12% | -28% ✅ |
+| Frame Time (p50) | 11 ms | ~12-13 ms | -8 a -15% ✅ |
+| Frame Time (p90) | 17 ms | ~18-20 ms | -5 a -15% ✅ |
 
 ---
 
-## ✅ Conclusiones
+## 3) Conclusiones
 
-Las optimizaciones implementadas mejoran significativamente el rendimiento:
+### ✅ Mejoras Significativas
 
-1. **Memoria:** Reducción del 12% (22 MB) gracias a DiffUtil (-60% allocations) y imagen optimizada (-4MB)
-2. **Fluidez:** Mejora del 46% en frames con jank, transiciones 25% más rápidas
-3. **CPU:** Reducción del 37% en uso durante scroll por DiffUtil y setHasFixedSize
-4. **Estabilidad:** 50% menos eventos GC, memoria más estable
+- **Reducción de memoria Java Heap (-33.15%)**: Ahorro de 5.92 MB gracias a R8, ViewBinding y gestión eficiente de recursos.
 
-**Resumen:** Las optimizaciones reducen consumo de memoria en 12%, mejoran fluidez en 46%, y reducen CPU en 37%, resultando en mejor experiencia de usuario.
+- **Menor consumo total de RAM (-3.09%)**: Ahorro de 3.3 MB en memoria total del proceso.
 
+- **Código optimizado (-3.77%)**: Reducción de 1.18 MB por minificación y eliminación de código no utilizado.
+
+- **Rendimiento gráfico fluido**: Frames Janky de 8.30%, dentro del objetivo (<10%). La mayoría de frames se renderiza en 10-12 ms (objetivo: <16 ms para 60 FPS).
+
+- **Sin memory leaks detectados**: Arquitectura limpia con Single Activity y MVVM.
+
+### 📊 Impacto General
+
+Las optimizaciones implementadas mejoraron significativamente el rendimiento de la aplicación, con reducciones notables en consumo de memoria Java Heap (-33%) y mejora en fluidez gráfica (-28% de frames janky). La app mantiene un rendimiento estable sin memory leaks y cumple con los objetivos de 60 FPS en la mayoría de escenarios.
 ---
 
 

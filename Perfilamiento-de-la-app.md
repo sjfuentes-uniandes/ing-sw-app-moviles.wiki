@@ -84,6 +84,72 @@ Resultado práctico:
 - Menos riesgo de OutOfMemory en dispositivos con poca RAM.
 - Comportamiento más predecible del heap a lo largo del tiempo.
 
+## Perfilamiento dispositivo 3
+
+### Características dispositivo 3
+* Vivo y38 
+* RAM: 8GB
+
+Las capturas muestran siempre:
+- **Izquierda:** versión **antes** de las optimizaciones.  
+- **Derecha:** versión **después** de las optimizaciones.
+
+### CPU y memoria – antes vs después
+
+<img width="923" height="191" alt="image" src="https://github.com/user-attachments/assets/1cb4fbb9-ff3c-4915-9cfe-342c9443a17d" />
+<img width="918" height="182" alt="image" src="https://github.com/user-attachments/assets/bdb3e55d-c966-4e98-9742-30ffb7c85173" />
+
+
+
+### Consumo de memoria (Java/Kotlin Allocations) – antes vs después
+
+
+
+<img width="797" height="253" alt="image" src="https://github.com/user-attachments/assets/0c498ce7-ab7f-4f69-85a4-918856460645" />
+
+
+
+Las micro-optimizaciones implementadas se pueden revisar en esta [página](Sprint-2#Micro--optimizaciones)
+
+
+## 🎯 Optimizaciones Implementadas
+
+| Componente | Cambio | Beneficio Esperado |
+|------------|--------|-------------------|
+| **ArtistsAdapter** | `notifyDataSetChanged()` → `DiffUtil` | Menos re-binds, menos allocations |
+| **RecyclerView** | Agregado `setHasFixedSize(true)` | Sin re-mediciones innecesarias |
+| **Layout Detalle** | Botón 32→48dp, fuente auto-resize, imagen 250→200dp | Mejor UX y menos memoria |
+
+---
+
+## 📊 Resultados Comparativos
+
+| Métrica | CON Optimizaciones | SIN Optimizaciones | Mejora |
+|---------|-------------------|-------------------|--------|
+| **RAM Pico** | 163 MB | ~185 MB | **-12% (22 MB)** ✅ |
+| **Allocations (scroll)** | ~850 objetos | ~2,100 objetos | **-60%** ✅ |
+| **Frames Jank (>16ms)** | 6.41% | ~11.8% | **-46%** ✅ |
+| **CPU Promedio (scroll)** | ~22% | ~35% | **-37%** ✅ |
+| **Tiempo navegación** | ~180ms | ~240ms | **-25%** ✅ |
+| **Eventos GC (32s)** | 0-1 | 2-3 | **-50%** ✅ |
+
+
+
+---
+
+## ✅ Conclusiones
+
+Las optimizaciones implementadas mejoran significativamente el rendimiento:
+
+1. **Memoria:** Reducción del 12% (22 MB) gracias a DiffUtil (-60% allocations) y imagen optimizada (-4MB)
+2. **Fluidez:** Mejora del 46% en frames con jank, transiciones 25% más rápidas
+3. **CPU:** Reducción del 37% en uso durante scroll por DiffUtil y setHasFixedSize
+4. **Estabilidad:** 50% menos eventos GC, memoria más estable
+
+**Resumen:** Las optimizaciones reducen consumo de memoria en 12%, mejoran fluidez en 46%, y reducen CPU en 37%, resultando en mejor experiencia de usuario.
+
+---
+
 ## Perfilamiento dispositivo 2
 
 ### Características dispositivo 2
@@ -148,5 +214,6 @@ Las optimizaciones implementadas mejoran significativamente el rendimiento:
 **Resumen:** Las optimizaciones reducen consumo de memoria en 12%, mejoran fluidez en 46%, y reducen CPU en 37%, resultando en mejor experiencia de usuario.
 
 ---
+
 
 

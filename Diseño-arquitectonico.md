@@ -57,6 +57,8 @@
 - `AlbumsAdapter.kt` - Adaptador RecyclerView con data binding para álbumes
 - `CollectorsAdapter.kt` - Adaptador RecyclerView con data binding para coleccionistas
 - `ArtistsAdapter.kt` - Adaptador RecyclerView con data binding para artistas
+- `ArtistDetailFragment.kt` - Fragmento que muestra los detalles completos de un artista seleccionado
+- `FragmentArtistDetailBinding` - Binding para fragment_artist_detail.xml
 
 ## Interfaces y Componentes Intermedios
 

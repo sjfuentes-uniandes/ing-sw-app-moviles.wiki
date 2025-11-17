@@ -485,5 +485,72 @@ fun createAlbum_fillsFormAndSubmits_navigatesBack()
 ---
 
 
+# Documentación de Pruebas UI - HU002 Detalle de Álbum 
+## Información General
+**Historia de Usuario:** HU002 - Consultar Información Detallada de un Álbum
+**Tipo de Pruebas:** UI/Instrumentadas con Espresso
+**Ubicación:** app/src/androidTest/java/com/example/vinilos/HU02-detalle-album/AlbumDetailFlowTest.kt
+**Framework:** Android Espresso + JUnit4
+**Nivel:** Integration/E2E (End-to-End)
 
+---
+
+## Objetivo de las Pruebas
+Validar el flujo completo de la funcionalidad de consulta de detalle de álbum desde la perspectiva del usuario, cubriendo:
+1. Navegación desde la lista de álbumes al detalle.
+2. Visualización correcta de la información del álbum.
+3. Retorno desde el detalle a la lista.
+4. Comportamiento de navegación consistente entre pantallas.
+
+---
+
+## Casos de Prueba Implementados
+### 1. navigateToAlbumDetail_and_backToList()
+
+**Descripción Funcional:**
+Verifica que un usuario pueda navegar desde la lista de álbumes al detalle de un álbum específico y regresar correctamente a la lista.
+
+**Flujo de Usuario:**
+1.Usuario abre la aplicación.
+2.Usuario navega al tab "Albums".
+3.Sistema carga y muestra la lista de álbumes.
+4.Usuario hace clic en el primer álbum de la lista.
+5.Sistema muestra la pantalla de detalle con la información del álbum.
+6.Usuario presiona el botón de regreso ("<").
+7.Sistema regresa a la lista de álbumes.
+
+**Descripción Técnica:**
+```Kotlin
+@Test
+fun navigateToAlbumDetail_and_backToList()
+```
+
+**Pasos de Ejecución:**
+| # | Acción | Selector | Tipo | Objetivo |
+|---|--------|----------|------|----------|
+| 1 | Click en tab Albums | R.id.navigation_albums | Bottom Navigation | Navegación a módulo |
+| 2 | Espera de carga | Thread.sleep(3000) | Delay fijo | Mitigar cold start del backend | | 3 | Verificar lista visible | R.id.albumsRv | RecyclerView | Validar carga de datos |
+| 4 | Click en primer álbum | R.id.albumsRv + ViewAction personalizado | RecyclerView Item | Navegación a detalle |
+| 5 | Verificar carátula de álbum | R.id.albumCover | ImageView | Validar UI de detalle |
+| 6 | Verificar nombre de álbum | R.id.albumName | TextView | Validar dato principal |
+| 7 | Verificar label de descripción | R.id.descriptionLabel con texto R.string.description | TextView | Validar estructura UI |
+| 8 | Click en botón back | R.id.btnBack | ImageButton | Acción de retorno |
+| 9 | Verificar lista visible nuevamente | R.id.albumsRv | RecyclerView | Validar navegación correcta |
+
+**Assertions (Verificaciones):**
+•✅ RecyclerView de álbumes se muestra después de navegar al tab
+•✅ Carátula del álbum es visible en el detalle
+•✅ Nombre del álbum es visible en el detalle
+•✅ Label "Description" está presente con el texto correcto
+•✅ RecyclerView de álbumes se muestra nuevamente tras presionar back
+
+**Cobertura Funcional:**
+•Navegación entre pantallas (lista ↔ detalle)
+•Carga de datos desde API (con tolerancia a cold start)
+•Renderizado de componentes UI del detalle
+•Botón de regreso funcional
+
+**Riesgos Mitigados:**
+•Backend en cold start (Render): espera de 3 segundos
+•Race conditions de carga asíncrona
 

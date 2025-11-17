@@ -41,6 +41,7 @@
 - `HomeViewModel.kt` - ViewModel básico con texto estático
 - `DashboardViewModel.kt` - ViewModel básico con texto estático
 - `NotificationsViewModel.kt` - ViewModel básico con texto estático
+- `ArtistDetailViewModel.kt` - Gestiona el estado del artista individual, carga de datos y manejo de errores de red para la vista de detalle
 
 ## View Layer (Vista)
 **Responsabilidad**: Interfaz de usuario y presentación

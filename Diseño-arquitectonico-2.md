@@ -53,8 +53,10 @@ Para el Sprint 2, se presentan los mismos diagramas de clases y componentes que 
 - `HomeFragment.kt` - Fragmento de página principal con botones de navegación
 - `AlbumsFragment.kt` - Fragmento que muestra lista de álbumes con pull-to-refresh
 - `AddAlbumsFragment.kt` - Fragmento que muestra el formulario para crear un album
+- `AlbumDetailFragment.kt` - Fragmento que muestra el detalle de un album
 - `CollectorsFragment.kt` - Fragmento que muestra lista de coleccionistas con pull-to-refresh
 - `ArtistsFragment.kt` - Fragmento que muestra la lista de artistas con pull-to-refresh
+- `ArtistDetailFragment.kt` - Fragmento que muestra el detalle de un artista
 - `DashboardFragment.kt` - Fragmento básico para artistas (placeholder)
 - `NotificationsFragment.kt` - Fragmento básico para usuarios (placeholder)
 - `AlbumsAdapter.kt` - Adaptador RecyclerView con data binding para álbumes

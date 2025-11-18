@@ -31,3 +31,13 @@
   - [Evidencia de reunión](Sprint-2#Evidencia-de-Reunión)
   - [Retrospectiva](Sprint-2#Retrospectiva)
 - **[Sprint 3](Sprint-3)**
+  - [Diseño arquitectonico](Sprint-3#Diseño-arquitectonico)
+  - [Estrategia de pruebas](Sprint-3#Estrategia-de-pruebas)
+  - [Artefactos de prueba](Sprint-3#Artefactos-de-prueba)
+    - [Inventario](Sprint-3#Inventario)
+    - [Script / Casos de prueba en Espresso](Sprint-3#Script-/-Casos-de-prueba-en-Espresso)
+    - [Reporte de defectos](Sprint-3#Reporte-de-defectos)
+  - [Micro-optimizaciones](Sprint-3#Micro-optimizaciones)
+  - [Perfilamiento de la app](Sprint-3#Perfilamiento-de-la-app)
+  - [Evidencia de reunión](Sprint-3#Evidencia-de-Reunión)
+  - [Retrospectiva](Sprint-3#Retrospectiva)

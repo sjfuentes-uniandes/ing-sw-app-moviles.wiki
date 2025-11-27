@@ -25,9 +25,10 @@
 [Código de las pruebas con Espresso](https://github.com/sjfuentes-uniandes/ing-sw-app-moviles/tree/develop/app/src/androidTest/java/com/example/vinilos)
 
 ### Pruebas de reconocimiento aleatorias y exploración sistemática
+[Pruebas de reconocimiento](Pruebas de reconocimiento)
 
 ### Revisión de accesibilidad
-
+[Accesibilidad](Accesibilidad)
 
 ### Reporte de defectos
 

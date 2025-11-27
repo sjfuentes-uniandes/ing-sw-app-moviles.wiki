@@ -26,7 +26,7 @@
 
 ### Pruebas de reconocimiento aleatorias y exploración sistemática
 
-### Revisión de accesibilidad
+### Revisión de accesibilidad
 
 
 ### Reporte de defectos

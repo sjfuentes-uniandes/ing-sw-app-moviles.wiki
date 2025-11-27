@@ -1,5 +1,11 @@
 ## Pruebas de reconocimiento y aleatorias
 
+Los dispositivos utilizados son:
+* Pixel 9 API 36
+* 
+* 
+* 
+
 ### Monkey testing
 
 Para las pruebas Monkey, se utilizó dispositivos físicos conectados a Android Studio, se instaló el APK de la aplicación y se procedio a ejecutar el siguiente comando:
@@ -72,13 +78,31 @@ Events injected: 300
 // Monkey finished
 ```
 
-Los dispositivos utilizados son:
-* Pixel 9 API 36
-* 
-* 
-* 
-
 Durante la ejecución de las pruebas Monkey en el primer dispositivo, no se detecta ningun error en la aplicación
 
 ### Pruebas de exploración
+
+Para las pruebas exploratorias, se utilizó Firebase Test Lab, se corrió una prueba Robo en un Pixel 5, nivel de API30 y se obtuvieron los siguientes resultados:
+
+* Duración de la pruebas de 5 minutos
+* 110 Acciones realizadas
+* 1 Actividad
+* 16 Pantallas 
+
+<img width="1144" height="573" alt="image" src="https://github.com/user-attachments/assets/a3c6ece1-b6c9-4dec-8ed6-63118549275a" />
+
+Los artefactos de pruebas generados se pueden encontrar en el siguientes [enlace](https://console.cloud.google.com/storage/browser/test-lab-6xrub9n6f94ws-jwu9quaqv890i/web-build_20251127_9olt/redfin-30-en_US-portrait/artifacts;tab=objects?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&prefix=&forceOnObjectsSortingFiltering=false)
+
+Además la herramienta generó un video con todas las acciones tomadas que se puede encontrar [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/sj_fuentes_uniandes_edu_co/IQBIl-aOd27iT7jH8hTamxVmAVTSQUV5u06ozhveHpxyPrE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Wqr094)
+
+En cuanto al rendimiento la aplicación tiene lo siguientes resultados:
+
+* Tiempo para la visualización inicial: 373ms
+
+<img width="1235" height="423" alt="image" src="https://github.com/user-attachments/assets/8d702d69-8480-48cd-829e-b5f924a45937" />
+
+Finalmente, en el apartado de accesibilidad se obtienen los siguientes resultados:
+
+<img width="1269" height="436" alt="image" src="https://github.com/user-attachments/assets/bcbaed7a-3281-4e2d-b031-13d804889e1d" />
+
 

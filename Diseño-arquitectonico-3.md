@@ -46,6 +46,8 @@ Para el Sprint 3, se agregan las clases y paquetes relacionados a los artistas y
 - `HomeViewModel.kt` - ViewModel básico con texto estático
 - `DashboardViewModel.kt` - ViewModel básico con texto estático
 - `NotificationsViewModel.kt` - ViewModel básico con texto estático
+- `AddTrackViewModel.kt` -  ViewModel que gestiona la lógica de negocio para agregar tracks a un álbum
+
 
 ## View Layer (Vista)
 **Responsabilidad**: Interfaz de usuario y presentación

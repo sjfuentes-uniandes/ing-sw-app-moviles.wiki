@@ -120,8 +120,6 @@ Finalmente, en el apartado de accesibilidad se obtienen los siguientes resultado
 
 ### 1.1 Propósito del Monkey Testing
 
-Monkey Testing es una técnica de pruebas automatizadas que genera eventos de usuario de forma pseudo-aleatoria para detectar crashes, errores inesperados y problemas de estabilidad en la aplicación. A diferencia de las pruebas estructuradas con Espresso, Monkey Testing no sigue un script predefinido sino que simula comportamiento caótico de usuario.
-
 Para la funcionalidad HU-008 "Agregar Track a Álbum", Monkey Testing se utiliza para:
 
 1. **Detectar comportamientos inesperados** cuando el usuario interactúa de forma no convencional con la interfaz

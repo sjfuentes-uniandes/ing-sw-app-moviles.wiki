@@ -911,13 +911,6 @@ A pesar de los 4 tests fallidos, **la funcionalidad HU-008 opera correctamente**
 - **Código fuente:** `app/src/main/java/com/example/vinilos/ui/albums/`
 - **Layouts:** `app/src/main/res/layout/fragment_add_track.xml`
 - **Strings:** `app/src/main/res/values/strings.xml`
-
-### 7.3 Documentos Relacionados
-
-- `HU-008-Pruebas-MonkeyTesting.md` - Pruebas aleatorias para HU-008
-- `RESULTADOS_TESTS_ESPRESSO_HU008.md` - Reporte detallado de resultados
-- `TESTS_ESPRESSO_HU008.md` - Guía completa de pruebas
-
 ---
 
 **Fin del documento**

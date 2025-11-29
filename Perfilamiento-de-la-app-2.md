@@ -86,12 +86,5 @@ Evaluar el impacto de microoptimizaciones basadas en Android Lint en calidad de 
 ✅ **Mejoran estabilidad** a largo plazo  
 ✅ **Reducen deuda técnica**  
 ✅ **Sin impacto negativo** en rendimiento  
-
-**ROI Estimado:**
-- Reducción de crashes: -30% en 3 meses
-- Menos tickets de soporte: -20%
-- Ahorro en refactoring: 40 horas de desarrollo
-- Mejor rating Play Store: +0.2-0.3 ⭐
-
 ---
 

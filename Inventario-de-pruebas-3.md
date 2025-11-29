@@ -4,7 +4,6 @@
 **Funcionalidad:** Agregar Track a un Álbum  
 **Versión del documento:** 1.0  
 **Fecha:** 29 de Noviembre de 2025  
-**Autor:** QA Team
 
 ---
 

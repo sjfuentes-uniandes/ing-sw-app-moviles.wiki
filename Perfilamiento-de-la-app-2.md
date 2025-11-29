@@ -12,6 +12,14 @@ Evaluar el impacto de microoptimizaciones basadas en Android Lint en calidad de 
 
 ---
 
+<img width="935" height="269" alt="image" src="https://github.com/user-attachments/assets/1331b259-2e43-4971-ab83-088234bc3140" />
+<img width="928" height="248" alt="image" src="https://github.com/user-attachments/assets/fa01c2e2-ad8b-4012-999b-ba6aefb334aa" />
+
+<img width="928" height="239" alt="image" src="https://github.com/user-attachments/assets/1fb72b4a-dc9a-427c-bbef-6f057fcc379f" />
+<img width="937" height="243" alt="image" src="https://github.com/user-attachments/assets/c93e3464-2d5e-4bd2-ac8d-499e4510b193" />
+
+
+
 ## ✅ Optimizaciones Implementadas (3)
 
 ### 1. Migración de APIs Deprecadas

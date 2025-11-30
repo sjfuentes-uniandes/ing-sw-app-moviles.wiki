@@ -912,5 +912,30 @@ A pesar de los 4 tests fallidos, **la funcionalidad HU-008 opera correctamente**
 - **Strings:** `app/src/main/res/values/strings.xml`
 ---
 
-**Fin del documento**
+# HU-006: Detalle de Coleccionista - Pruebas con Espresso
 
+**Historia de Usuario:** HU-006  
+**Funcionalidad:** Ver Detalle de Coleccionista  
+**Versión del documento:** 1.0  
+**Fecha:** 29 de Noviembre de 2025  
+
+---
+
+## 1. Introducción y Objetivos
+
+### 1.1 Descripción de la Funcionalidad
+
+La historia de usuario HU-006 permite a los usuarios visualizar la información detallada de un coleccionista específico seleccionado desde la lista principal. La funcionalidad incluye:
+
+- Navegación desde el listado de coleccionistas hacia la vista de detalle
+- Visualización de datos de contacto: Nombre completo, Teléfono y Email
+- Visualización de la lista de álbumes favoritos asociados al coleccionista
+- Navegación de regreso al listado general
+
+### 1.2 Objetivos de las Pruebas
+
+Las pruebas de UI con Espresso para HU-006 tienen los siguientes objetivos:
+
+1. **Validar el flujo de navegación** desde la pestaña de coleccionistas hasta el detalle individual
+2. **Verificar la presencia y correcta visualización** de los datos del coleccionista (Email, Teléfono)
+3. **Comprobar la carga de la lista de álbum

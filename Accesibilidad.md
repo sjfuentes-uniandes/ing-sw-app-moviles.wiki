@@ -20,4 +20,10 @@ Todos los cambios realizados para mejorar la accesibilidad, se reflejan en el si
 
 ### TalkBack
 
+Se detectó que varios problemas en las vistas, pues algunos elementos carecían de atributos 'android:contentDescription' para mejorar compatibilidad con TalkBack o contenían elementos de texto quemados, para eso se agregaron los atributos 'contentDescription' y se reemplazaron las secciones de texto quemado por cadenas externalizadas desde strings.xml
+
 ### Lint
+
+El análisis en Lint reflejó que eran necesarios cambios adicionales en accesibilidad para preparar el tamaño del texto a internacionalización, ajuste de contrastes y mejoras en la presentación de la información en las vistas de álbumes, artistas y coleccionistas.
+
+Los cambios finales para mejorar la accesibilidad con Lint y TalkBack se pueden ver en el siguente [Pull request](https://github.com/sjfuentes-uniandes/ing-sw-app-moviles/commit/cbb32ee127a558515f73af2793344b4800c2b2ce#diff-1eb78e265aeb7c8098fb4a41c280a0d20d33de5d897564a5a2b70808d0de242c)
